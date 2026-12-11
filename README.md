@@ -7,6 +7,11 @@ Torneo de openings de anime en tiempo real donde los usuarios votan por sus open
 ---
 🌐 [Live Demo](https://animeopenings-gg.onrender.com/home)
 
+> [!WARNING]
+> **API deprecated / API obsoleta:** The `api.animethemes.moe` REST API has been deprecated, so this project will not work correctly until it is updated to use the AnimeThemes GraphQL API.
+>
+> **API obsoleta:** La API REST de `api.animethemes.moe` ha sido deprecada, por lo que este proyecto no funcionará hasta que se actualice para utilizar la API GraphQL de AnimeThemes.
+
 ## Tech Stack / Stack técnico
 
 | Layer | Technology |
